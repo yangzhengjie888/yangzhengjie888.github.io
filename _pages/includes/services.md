@@ -1,5 +1,5 @@
 # 🛠 Services
-- *2026*, Guest Lecturer for CS4486 Artificial Intelligence and CS5187 Vision and Image at CityUHK
+- *2026*, Guest Lecturer for CS4486 Artificial Intelligence at CityUHK
 - *2026*, Session Chair for AI4Science
 - *2026*, Special Issue Chair for AI4Science
 - *2025*, Track Co-Chair for SmartIoT
