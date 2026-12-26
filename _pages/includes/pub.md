@@ -2,6 +2,7 @@
 # 📝 Publications
 (*: equal contribution, <u>underlined name</u>: student first author I co-mentor, #: corresponding author)
 
+- `IEEE TETCI 2026` [Semi-Supervised Learning With Expectation Maximization and Majority Tuning](https://doi.org/10.1109/TETCI.2026.3763134), <u>Guanyi Zhao</u>, **Zhengjie Yang**#, Juntao Hu, Dapeng Oliver Wu
 - `IEEE TC 2026` [When Federated Learning Meets Partial Label Data](https://ieeexplore.ieee.org/abstract/document/11816047/), <u>Sen Fu</u>, **Zhengjie Yang**, Wei Bao, Albert Y. Zomaya
 - `NeurIPS 2026` [FedCAG: Federated Causality-Aware Graph Learning for Multi-Cloud Workload Forecasting](https://neurips.cc/virtual/2026/poster/153757), <u>Yongcan Luo</u>, **Zhengjie Yang**#, Jiahao Zheng, Hao Wang, Wei Bao, Dapeng Wu
 - `IEEE TETCI 2026` [SageIQ: Scene-Graph-Guided Blind Image Quality Assessment](https://doi.org/10.1109/TETCI.2026.3688153), <u>Renwei Yang</u>, **Zhengjie Yang**, Yun Wang, Dapeng Oliver Wu, Shiqi Wang
