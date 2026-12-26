@@ -2,6 +2,8 @@
 # 📝 Publications
 (*: equal contribution, <u>underlined name</u>: student first author I co-mentor, #: corresponding author)
 
+## *-2026-*
+
 - <strong class="pub-venue">[IEEE TETCI]</strong> [Semi-Supervised Learning With Expectation Maximization and Majority Tuning](https://doi.org/10.1109/TETCI.2026.3763134)<br>
   <u>Guanyi Zhao</u>, **Zhengjie Yang**<sup>#</sup>, Juntao Hu, Dapeng Oliver Wu<br>
   IEEE Transactions on Emerging Topics in Computational Intelligence (TETCI), 2026.
@@ -32,6 +34,10 @@
 - <strong class="pub-venue">[TAI]</strong> [FedA 4: Federated Learning with Anti-Bias Aggregation and TrAjectory-Based Adaptation](https://doi.org/10.53941/tai.2026.100003)<br>
   <u>Guanyi Zhao</u>, Juntao Hu, **Zhengjie Yang**<sup>#</sup>, Dapeng Oliver Wu<br>
   Transactions on Artificial Intelligence (TAI), 2026.
+{: .publication-list}
+
+## *-2025-*
+
 - <strong class="pub-venue">[CIKM]</strong> [Toward Secure Federated Partial Label Learning Against Poisoning Attacks](https://doi.org/10.1145/3746252.3760849)<br>
   <u>Xubin Chen</u>, **Zhengjie Yang**, Xinyi Sheng, Sen Fu, Wei Bao<br>
   Proceedings of the ACM International Conference on Information and Knowledge Management (CIKM), 2025. (CCF-B)
@@ -44,27 +50,47 @@
 - <strong class="pub-venue">[IEEE TNNLS]</strong> [Pleno-Alignment Framework for Stock Trend Prediction](https://doi.org/10.1109/TNNLS.2025.3561811)<br>
   <u>Yongcan Luo</u><sup>&#42;</sup>, <u>Jiahao Zheng</u><sup>&#42;</sup>, **Zhengjie Yang**, Ning Chen, Dapeng Wu<br>
   IEEE Transactions on Neural Networks and Learning Systems (TNNLS), 2025. (CCF-B)
+{: .publication-list}
+
+## *-2024-*
+
 - <strong class="pub-venue">[IEEE TDSC]</strong> [FairGuard: A Fairness Attack and Defense Framework in Federated Learning](https://doi.org/10.1109/TDSC.2024.3520134)<br>
   <u>Xinyi Sheng</u>, **Zhengjie Yang**, Wei Bao<br>
   IEEE Transactions on Dependable and Secure Computing (TDSC), 2024. (CCF-A)
 - <strong class="pub-venue">[IEEE TBD]</strong> [Personalized Federated Learning with Contrastive Momentum](https://doi.org/10.1109/TBDATA.2024.3403387)<br>
   <u>Sen Fu</u>, **Zhengjie Yang**, Chuang Hu, Wei Bao<br>
   IEEE Transactions on Big Data (TBD), 2024. (CCF-C)
+{: .publication-list}
+
+## *-2023-*
+
 - <strong class="pub-venue">[IEEE ICDCS]</strong> [Hierarchical Federated Learning with Adaptive Momentum in Multi-tier Networks](https://doi.org/10.1109/ICDCS57875.2023.00053)<br>
   **Zhengjie Yang**, Sen Fu, Wei Bao, Dong Yuan, Bing Bing Zhou<br>
   Proceedings of the IEEE International Conference on Distributed Computing Systems (ICDCS), 2023. (CCF-B)
 - <strong class="pub-venue">[IEEE TPDS]</strong> [Hierarchical Federated Learning with Momentum Acceleration in Multi-tier Networks](https://doi.org/10.1109/TPDS.2023.3294688)<br>
   **Zhengjie Yang**, Sen Fu, Wei Bao, Dong Yuan, Albert Y. Zomaya<br>
   IEEE Transactions on Parallel and Distributed Systems (TPDS), 2023. (CCF-A)
+{: .publication-list}
+
+## *-2022-*
+
 - <strong class="pub-venue">[IEEE TPDS]</strong> [Federated Learning with Nesterov Accelerated Gradient](https://doi.org/10.1109/TPDS.2022.3206480)<br>
   **Zhengjie Yang**, Wei Bao, Dong Yuan, Nguyen H. Tran, Albert Y. Zomaya<br>
   IEEE Transactions on Parallel and Distributed Systems (TPDS), 2022. (CCF-A)
 - <strong class="pub-venue">[IEEE TAI]</strong> [FastSlowMo: Federated Learning with Combined Worker and Aggregator Momenta](https://doi.org/10.1109/TAI.2022.3187678)<br>
   **Zhengjie Yang**, Sen Fu, Wei Bao, Dong Yuan, Albert Y. Zomaya<br>
   IEEE Transactions on Artificial Intelligence (TAI), 2022.
+{: .publication-list}
+
+## *-2018-*
+
 - <strong class="pub-venue">[ACM MSWiM]</strong> [SFog: Seamless Fog Computing Environment for Mobile IoT Applications](https://doi.org/10.1145/3242102.3242107)<br>
   Wei Bao, Dong Yuan, **Zhengjie Yang**, Shen Wang, Bing Bing Zhou, Stewart Adams, Albert Y. Zomaya<br>
   Proceedings of the ACM International Conference on Modeling, Analysis and Simulation of Wireless and Mobile Systems (MSWiM), 2018. (CCF-C)
+{: .publication-list}
+
+## *-2017-*
+
 - <strong class="pub-venue">[IEEE ComMag]</strong> [Follow Me Fog: Toward Seamless Handover Timing Schemes in a Fog Computing Environment](https://doi.org/10.1109/MCOM.2017.1700363)<br>
   Wei Bao, Dong Yuan, **Zhengjie Yang**, Shen Wang, Wei Li, Bing Bing Zhou, Albert Y. Zomaya<br>
   IEEE Communications Magazine, 2017.
