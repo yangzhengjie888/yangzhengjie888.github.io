@@ -1,4 +1,5 @@
-jsonpickle==1.4.2
+beautifulsoup4>=4.9,<5
+requests>=2.31,<3
 scholarly==1.5.1
 # scholarly 1.5.1 imports bibtexparser.bibdatabase, which is absent in v2.
 bibtexparser==1.4.4

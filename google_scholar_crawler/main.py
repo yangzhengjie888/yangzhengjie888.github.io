@@ -1,8 +1,32 @@
-from scholarly import scholarly
 import json
 import logging
-from datetime import datetime
 import os
+from datetime import datetime
+
+import requests
+from bs4 import BeautifulSoup
+from scholarly.author_parser import AuthorParser
+
+
+class ScholarBlocked(Exception):
+    """Google Scholar refused the request or requires human verification."""
+
+
+class ProfilePages:
+    """Provide pages to AuthorParser without scholarly's unbounded 403 retries."""
+
+    def __init__(self, session):
+        self.session = session
+
+    def _get_soup(self, path):
+        response = self.session.get('https://scholar.google.com' + path, timeout=(5, 20))
+        if response.status_code in (403, 429):
+            raise ScholarBlocked(f'Google Scholar returned HTTP {response.status_code}.')
+        response.raise_for_status()
+        soup = BeautifulSoup(response.text.replace('\xa0', ' '), 'html.parser')
+        if soup.select_one('#gs_captcha_ccl, #recaptcha, #captcha-form, .rc-doscaptcha-body'):
+            raise ScholarBlocked('Google Scholar requested a CAPTCHA.')
+        return soup
 
 
 def main():
@@ -15,15 +39,11 @@ def main():
     if not scholar_id:
         raise ValueError('GOOGLE_SCHOLAR_ID is missing or empty.')
 
-    scholarly.set_logger(True)
-    scholarly.set_timeout(15)
-    scholarly.set_retries(2)
-    # scholarly 1.5.1 can retry HTTP 403/CAPTCHA indefinitely even with
-    # set_retries configured. Keep the workflow's outer timeout as well.
-    logger.info('Fetching Google Scholar author profile...')
-    author: dict = scholarly.search_author_id(scholar_id)
-    logger.info('Profile fetched; fetching citation statistics and publications...')
-    scholarly.fill(author, sections=['basics', 'indices', 'counts', 'publications'])
+    logger.info('Fetching Google Scholar profile, citations and publications...')
+    with requests.Session() as session:
+        parser = AuthorParser(ProfilePages(session))
+        author = parser.get_author(scholar_id)
+        parser.fill(author, sections=['basics', 'indices', 'counts', 'publications'])
     if not isinstance(author.get('citedby'), int) or author['citedby'] < 0:
         raise ValueError('Profile did not contain a valid citation count; no data written.')
 
@@ -46,4 +66,8 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    try:
+        main()
+    except ScholarBlocked as error:
+        logging.warning('%s Skipping this update.', error)
+        raise SystemExit(75)

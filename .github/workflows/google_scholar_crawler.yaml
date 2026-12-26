@@ -39,18 +39,26 @@ jobs:
           pip install -r requirements.txt
 
       - name: Fetch Google Scholar citation data
+        id: fetch
         working-directory: ./google_scholar_crawler
         env:
           GOOGLE_SCHOLAR_ID: ${{ secrets.GOOGLE_SCHOLAR_ID }}
         run: |
           status=0
-          timeout --kill-after=10s 5m python -u main.py || status=$?
-          if [ "$status" -eq 124 ] || [ "$status" -eq 137 ]; then
-            echo "::error::Google Scholar fetch exceeded 5 minutes. Check the request logs above for HTTP 403, CAPTCHA, or connection timeouts. No citation data will be published."
+          timeout --kill-after=10s 2m python -u main.py || status=$?
+          if [ "$status" -eq 75 ]; then
+            message="Google Scholar denied access. Skipped this update and kept the previous citation data. The next scheduled run will try again."
+            echo "::warning::$message"
+            echo "$message" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
           fi
-          exit "$status"
+          if [ "$status" -ne 0 ]; then
+            exit "$status"
+          fi
+          echo "updated=true" >> "$GITHUB_OUTPUT"
 
       - name: Push citation data to google-scholar-stats branch
+        if: steps.fetch.outputs.updated == 'true'
         working-directory: ./google_scholar_crawler/results
         run: |
           git init
