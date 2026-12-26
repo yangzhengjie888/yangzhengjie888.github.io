@@ -70,6 +70,22 @@
     font-size: 1em;
   }
 
+  .publication-list {
+    .pub-venue {
+      color: #e60000;
+      white-space: nowrap;
+    }
+
+    a {
+      color: #1649a4;
+      text-decoration: underline;
+    }
+
+    sup {
+      font-weight: bold;
+    }
+  }
+
   /* paragraph indents */
   p {
     margin: 0 0 $indent-var;
