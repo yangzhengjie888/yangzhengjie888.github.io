@@ -3,8 +3,8 @@ working with
 [Prof. Dapeng Wu](https://www.cs.cityu.edu.hk/~dapengwu/). Previously, I was a Postdoctoral Researcher at [The Hong 
 Kong University of Science and Technology (HKUST)](https://hkust.edu.hk/). I received my Ph.D. in Computer Science 
 from [The University of Sydney (USYD)](https://www.sydney.edu.au/), advised by [A/Prof. Wei Bao](https://profiles.sydney.edu.au/wei.bao) and 
-[Prof. Albert Y. Zomaya](https://profiles.sydney.edu.au/albert.zomaya). I also received my Master's degree in Information Technology from The University of 
-Sydney and my Bachelor's degree in Information Technology from [Queensland University of Technology (QUT)](https://www.qut.edu.au/). Beyond academia, I have several years of industry experience in cloud-based systems and software development, including serving as a Technical Lead at Link Group Pty Ltd, Australia.
+[Prof. Albert Y. Zomaya](https://profiles.sydney.edu.au/albert.zomaya). I also received my Master's degree in Software Engineering from The University of
+Sydney and my Bachelor's degree in Information Systems from [Queensland University of Technology (QUT)](https://www.qut.edu.au/). Beyond academia, I have several years of industry experience in cloud-based systems and software development, including serving as a Technical Lead at Link Group Pty Ltd, Australia.
 
 My research focuses on **federated learning, distributed machine learning, weakly supervised learning, and MLLMs**, with particular interests in
 improving the **efficiency**, **trustworthy**, and **generalizability** of learning over edge, cloud, and multi-tier 
